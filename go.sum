@@ -22,8 +22,8 @@ github.com/decred/dcrd/dcrec/secp256k1/v4 v4.0.1 h1:YLtO71vCjJRCBcrPMtQ9nqBsqpA1
 github.com/decred/dcrd/dcrec/secp256k1/v4 v4.0.1/go.mod h1:hyedUtir6IdtD/7lIxGeCxkaw7y45JueMRL4DIyJDKs=
 github.com/ethereum/go-ethereum v1.17.6 h1:27mdzjoN/bjz+rgjjZPGnD6E44W/Nd+vG+FKQFd/heg=
 github.com/ethereum/go-ethereum v1.17.6/go.mod h1:nl9wZjMuIjAottU6bq82UihXPbyY0jHHwkYXhnYhmU4=
-github.com/ethpandaops/beacon v0.73.1-0.20261216213329-6a6576aba888 h1:00uuHM5EfzxGK5Ghb7gvq9HXeDdVq0E6qQUB1AYWfg0=
-github.com/ethpandaops/beacon v0.73.1-0.20261216213329-6a6576aba888/go.mod h1:tn/2TSEdi7qAeRkzNrvmYN+QMsT+wI03FhCyoaXmgiI=
+github.com/ethpandaops/beacon v0.73.1-0.20261216213707-ab683e40bc36 h1:IwcwaAufWtrrYAShsYEOgm3TRi/Tjv5L9+EXQR2/WWg=
+github.com/ethpandaops/beacon v0.73.1-0.20261216213707-ab683e40bc36/go.mod h1:tn/2TSEdi7qAeRkzNrvmYN+QMsT+wI03FhCyoaXmgiI=
 github.com/ethpandaops/ethwallclock v0.5.0 h1:UZmH3uKHZTZczMGz0ZMTIHTY5q5vNkczfo7eZgOGn5o=
 github.com/ethpandaops/ethwallclock v0.5.0/go.mod h1:y0Cu+mhGLlem19vnAV2x0hpFS5KZ7oOi2SWYayv9l24=
 github.com/ethpandaops/go-eth2-client v0.1.15-0.20261215134935-c5528b5cba9a h1:acLyGPpLcrbRCDH+aPr1IAIsVXt/yNKvoCjIHUv6jUc=

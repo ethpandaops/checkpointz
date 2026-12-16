@@ -5,7 +5,7 @@ go 1.26.10
 require (
 	github.com/chuckpreslar/emission v0.0.0-20170206194824-a7ddd980baf9
 	github.com/creasty/defaults v1.6.0
-	github.com/ethpandaops/beacon v0.73.1-0.20261216213329-6a6576aba888
+	github.com/ethpandaops/beacon v0.73.1-0.20261216213707-ab683e40bc36
 	github.com/ethpandaops/ethwallclock v0.5.0
 	github.com/ethpandaops/go-eth2-client v0.1.15-0.20261215134935-c5528b5cba9a
 	github.com/go-co-op/gocron v1.18.0
