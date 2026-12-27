@@ -382,13 +382,31 @@ func (d *Default) downloadAndStoreBeaconState(ctx context.Context, stateRoot pha
 	// by-slot request with a state from a different chain view (e.g. its stale
 	// head dialed forward through empty slots) instead of erroring; asked for
 	// the exact root it errors, and the caller retries with another node.
-	beaconState, err := node.Beacon.FetchBeaconState(ctx, eth.RootAsString(stateRoot))
+	stateID := eth.RootAsString(stateRoot)
+
+	// Genesis is identical on every node, and not every client can look it up by root.
+	if slot == phase0.Slot(0) {
+		stateID = "genesis"
+	}
+
+	beaconState, err := node.Beacon.FetchBeaconState(ctx, stateID)
 	if err != nil {
 		return fmt.Errorf("failed to fetch beacon state: %w", err)
 	}
 
 	if beaconState == nil {
 		return errors.New("beacon state is nil")
+	}
+
+	if slot == phase0.Slot(0) {
+		root, err := d.sszEncoder.GetStateRoot(beaconState)
+		if err != nil {
+			return fmt.Errorf("failed to compute genesis state root: %w", err)
+		}
+
+		if root != stateRoot {
+			return fmt.Errorf("genesis state root mismatch: got %#x, want %#x", root, stateRoot)
+		}
 	}
 
 	expiresAt := time.Now().Add(FinalityHaltedServingPeriod)
