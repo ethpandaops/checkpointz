@@ -86,6 +86,8 @@ func (e *Encoder) GetBlockRoot(block *spec.VersionedSignedBeaconBlock) (root pha
 		blockObj = block.Gloas.Message
 	case spec.DataVersionHeze:
 		blockObj = block.Heze.Message
+	case spec.DataVersionIzar:
+		blockObj = block.Izar.Message
 	default:
 		return phase0.Root{}, errors.New("unknown block version")
 	}
@@ -125,6 +127,8 @@ func (e *Encoder) EncodeBlockSSZ(block *spec.VersionedSignedBeaconBlock) ([]byte
 		blockObj = block.Gloas
 	case spec.DataVersionHeze:
 		blockObj = block.Heze
+	case spec.DataVersionIzar:
+		blockObj = block.Izar
 	default:
 		return nil, errors.New("unknown block version")
 	}
@@ -154,6 +158,8 @@ func (e *Encoder) EncodeBlockJSON(block *spec.VersionedSignedBeaconBlock) ([]byt
 		blockObj = block.Gloas
 	case spec.DataVersionHeze:
 		blockObj = block.Heze
+	case spec.DataVersionIzar:
+		blockObj = block.Izar
 	default:
 		return nil, errors.New("unknown block version")
 	}
@@ -188,6 +194,8 @@ func (e *Encoder) GetStateRoot(beaconState *spec.VersionedBeaconState) (root pha
 		stateObj = beaconState.Gloas
 	case spec.DataVersionHeze:
 		stateObj = beaconState.Heze
+	case spec.DataVersionIzar:
+		stateObj = beaconState.Izar
 	default:
 		return phase0.Root{}, errors.New("unknown state version")
 	}
@@ -226,6 +234,8 @@ func (e *Encoder) EncodeStateSSZ(beaconState *spec.VersionedBeaconState) ([]byte
 		stateObj = beaconState.Gloas
 	case spec.DataVersionHeze:
 		stateObj = beaconState.Heze
+	case spec.DataVersionIzar:
+		stateObj = beaconState.Izar
 	default:
 		return nil, errors.New("unknown state version")
 	}

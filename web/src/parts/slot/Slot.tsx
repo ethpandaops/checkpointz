@@ -42,6 +42,8 @@ export default function Slot(props: { slot: number }) {
         return data?.data?.block?.Gloas;
       case 'HEZE':
         return data?.data?.block?.Heze;
+      case 'IZAR':
+        return data?.data?.block?.Izar;
       case 'PHASE0':
         return data?.data?.block?.Phase0;
     }
