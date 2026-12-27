@@ -22,12 +22,12 @@ github.com/decred/dcrd/dcrec/secp256k1/v4 v4.0.1 h1:YLtO71vCjJRCBcrPMtQ9nqBsqpA1
 github.com/decred/dcrd/dcrec/secp256k1/v4 v4.0.1/go.mod h1:hyedUtir6IdtD/7lIxGeCxkaw7y45JueMRL4DIyJDKs=
 github.com/ethereum/go-ethereum v1.17.6 h1:27mdzjoN/bjz+rgjjZPGnD6E44W/Nd+vG+FKQFd/heg=
 github.com/ethereum/go-ethereum v1.17.6/go.mod h1:nl9wZjMuIjAottU6bq82UihXPbyY0jHHwkYXhnYhmU4=
-github.com/ethpandaops/beacon v0.73.1-0.20261214132336-215f74c29f91 h1:S3k9XFfGBSbm+kA7LpXMZdKWA2BDFhIxX1bbSJlvnvE=
-github.com/ethpandaops/beacon v0.73.1-0.20261214132336-215f74c29f91/go.mod h1:gOss2wuD7DndJTwzNXZEp3H3iEUnEYdGeGlYbBIy1hU=
+github.com/ethpandaops/beacon v0.73.1-0.20261227225509-fa9978469c9f h1:f2uw6eijtlMzkKjhAmaWCMYg7a1Oxw0poEtrtpRsT70=
+github.com/ethpandaops/beacon v0.73.1-0.20261227225509-fa9978469c9f/go.mod h1:6F6hM8itkFqQv0tLMhgKP2kHF6JvInLR3LoCgQZO7Ws=
 github.com/ethpandaops/ethwallclock v0.5.0 h1:UZmH3uKHZTZczMGz0ZMTIHTY5q5vNkczfo7eZgOGn5o=
 github.com/ethpandaops/ethwallclock v0.5.0/go.mod h1:y0Cu+mhGLlem19vnAV2x0hpFS5KZ7oOi2SWYayv9l24=
-github.com/ethpandaops/go-eth2-client v0.1.14 h1:ubOE+QyPXE5PfZHv4vNvLHVcUU3XxWFQZ1HwyVdKE2k=
-github.com/ethpandaops/go-eth2-client v0.1.14/go.mod h1:dySpjP7mJmCPROZDh9YG3weyFioPBBjFtSxfLRa5A9M=
+github.com/ethpandaops/go-eth2-client v0.1.16-0.20261224225232-5a69a5435939 h1:PWurIqgPDvP2yXj1hNaRnyhBZi5PtBCQ8A/4ZYU6v2k=
+github.com/ethpandaops/go-eth2-client v0.1.16-0.20261224225232-5a69a5435939/go.mod h1:dySpjP7mJmCPROZDh9YG3weyFioPBBjFtSxfLRa5A9M=
 github.com/frankban/quicktest v1.14.6 h1:7Xjx+VpznH+oBnejlPUj8oUpdxnVs4f8XU8WnHkI4W8=
 github.com/frankban/quicktest v1.14.6/go.mod h1:4ptaffx2x8+WTWXmUCuVU6aPUX1/Mz7zb5vbUoiM6w0=
 github.com/fsnotify/fsnotify v1.4.7/go.mod h1:jwhsz4b93w/PPRr/qN1Yymfu8t87LnFCMoQvtojpjFo=

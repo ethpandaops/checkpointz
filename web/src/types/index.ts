@@ -76,7 +76,7 @@ export interface APIBeaconBlockMessage {
 }
 
 export interface APIBeaconBlock {
-  Version: 'BELLATRIX' | 'ALTAIR' | 'PHASE0' | 'CAPELLA' | 'DENEB' | 'ELECTRA' | 'FULU' | 'GLOAS' | 'HEZE';
+  Version: 'BELLATRIX' | 'ALTAIR' | 'PHASE0' | 'CAPELLA' | 'DENEB' | 'ELECTRA' | 'FULU' | 'GLOAS' | 'HEZE' | 'IZAR';
   Altair?: APIBeaconBlockMessage;
   Bellatrix?: APIBeaconBlockMessage;
   Capella?: APIBeaconBlockMessage;
@@ -86,6 +86,7 @@ export interface APIBeaconBlock {
   Fulu?: APIBeaconBlockMessage;
   Gloas?: APIBeaconBlockMessage;
   Heze?: APIBeaconBlockMessage;
+  Izar?: APIBeaconBlockMessage;
 }
 
 export interface APIBeaconSlotBlock {
