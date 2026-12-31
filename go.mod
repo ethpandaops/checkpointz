@@ -7,11 +7,11 @@ require (
 	github.com/creasty/defaults v1.6.0
 	github.com/ethpandaops/beacon v0.73.1-0.20261227225509-fa9978469c9f
 	github.com/ethpandaops/ethwallclock v0.5.0
-	github.com/ethpandaops/go-eth2-client v0.1.16-0.20261224225232-5a69a5435939
+	github.com/ethpandaops/go-eth2-client v0.1.16-0.20261231134045-4de51ffbadc0
 	github.com/go-co-op/gocron v1.18.0
 	github.com/julienschmidt/httprouter v1.3.0
 	github.com/nanmu42/gzip v1.2.0
-	github.com/pk910/dynamic-ssz v1.4.0
+	github.com/pk910/dynamic-ssz v1.5.0
 	github.com/pkg/errors v0.9.1
 	github.com/prometheus/client_golang v1.23.2
 	github.com/sirupsen/logrus v1.9.3
