@@ -26,8 +26,8 @@ github.com/ethpandaops/beacon v0.73.1-0.20261227225509-fa9978469c9f h1:f2uw6eijt
 github.com/ethpandaops/beacon v0.73.1-0.20261227225509-fa9978469c9f/go.mod h1:6F6hM8itkFqQv0tLMhgKP2kHF6JvInLR3LoCgQZO7Ws=
 github.com/ethpandaops/ethwallclock v0.5.0 h1:UZmH3uKHZTZczMGz0ZMTIHTY5q5vNkczfo7eZgOGn5o=
 github.com/ethpandaops/ethwallclock v0.5.0/go.mod h1:y0Cu+mhGLlem19vnAV2x0hpFS5KZ7oOi2SWYayv9l24=
-github.com/ethpandaops/go-eth2-client v0.1.16-0.20261231134045-4de51ffbadc0 h1:t5tTgOnufIl5me+spNUVCiO0lbEBRbde5hmQ4Q7UXvY=
-github.com/ethpandaops/go-eth2-client v0.1.16-0.20261231134045-4de51ffbadc0/go.mod h1:g93hiwmGAdxaTyc3Igs0l8LtnFZbPFHnRROp87xwZVc=
+github.com/ethpandaops/go-eth2-client v0.1.16-0.20270101055531-497e9935ba01 h1:JWAsasGKMEDDAMpQ/YZAXARZzuBZrsg34iT9W3kmZKk=
+github.com/ethpandaops/go-eth2-client v0.1.16-0.20270101055531-497e9935ba01/go.mod h1:g93hiwmGAdxaTyc3Igs0l8LtnFZbPFHnRROp87xwZVc=
 github.com/frankban/quicktest v1.14.6 h1:7Xjx+VpznH+oBnejlPUj8oUpdxnVs4f8XU8WnHkI4W8=
 github.com/frankban/quicktest v1.14.6/go.mod h1:4ptaffx2x8+WTWXmUCuVU6aPUX1/Mz7zb5vbUoiM6w0=
 github.com/fsnotify/fsnotify v1.4.7/go.mod h1:jwhsz4b93w/PPRr/qN1Yymfu8t87LnFCMoQvtojpjFo=
